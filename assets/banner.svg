@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Pol Fajardo · IA aplicada a ciberseguridad">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1b2230" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#0d1117" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .prompt { fill: #3fb950; font-size: 18px; }
+      .cmd { fill: #c9d1d9; font-size: 18px; }
+      .name { fill: #f0f6fc; font-size: 60px; font-weight: 700; letter-spacing: -1px; }
+      .role { fill: #58a6ff; font-size: 24px; }
+      .out { fill: #8b949e; font-size: 18px; }
+      .lbl { fill: #6e7681; font-size: 13px; }
+      .dot { fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="760" height="318" rx="14" fill="url(#fade)"/>
+
+  <!-- terminal -->
+  <g class="mono">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.3s" fill="freeze"/>
+      <text x="48" y="62"><tspan class="prompt">pol@lab:~$ </tspan><tspan class="cmd">whoami</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.4s" fill="freeze"/>
+      <text x="46" y="134" class="name">Pol Fajardo</text>
+      <text x="48" y="172" class="role">IA aplicada a ciberseguridad</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.3s" fill="freeze"/>
+      <text x="48" y="222"><tspan class="prompt">pol@lab:~$ </tspan><tspan class="cmd">cat ahora.txt</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="2.1s" dur="0.3s" fill="freeze"/>
+      <text x="48" y="250" class="out">Máster Ciber + IA (Evolve) · rumbo a la eJPT · Barcelona</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="2.6s" dur="0.2s" fill="freeze"/>
+      <text x="48" y="286" class="prompt">pol@lab:~$</text>
+      <rect x="166" y="271" width="10" height="20" fill="#c9d1d9">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- anomaly detection plot -->
+  <g transform="translate(820 52)">
+    <rect x="0" y="0" width="330" height="216" rx="10" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
+    <text x="16" y="26" class="mono lbl">isolation_forest(trafico)</text>
+    <line x1="16" y1="196" x2="314" y2="196" stroke="#30363d"/>
+    <line x1="16" y1="40" x2="16" y2="196" stroke="#30363d"/>
+    <g class="dot" fill-opacity="0.75">
+      <circle cx="118" cy="140" r="4"/><circle cx="132" cy="128" r="4"/><circle cx="104" cy="152" r="4"/>
+      <circle cx="146" cy="146" r="4"/><circle cx="126" cy="160" r="4"/><circle cx="140" cy="114" r="4"/>
+      <circle cx="160" cy="132" r="4"/><circle cx="112" cy="124" r="4"/><circle cx="96" cy="138" r="4"/>
+      <circle cx="154" cy="160" r="4"/><circle cx="170" cy="148" r="4"/><circle cx="136" cy="170" r="4"/>
+      <circle cx="122" cy="108" r="4"/><circle cx="176" cy="122" r="4"/><circle cx="88" cy="160" r="4"/>
+      <circle cx="150" cy="100" r="4"/><circle cx="182" cy="164" r="4"/><circle cx="108" cy="172" r="4"/>
+      <circle cx="166" cy="112" r="4"/><circle cx="130" cy="146" r="4"/><circle cx="196" cy="140" r="4"/>
+      <circle cx="100" cy="114" r="4"/><circle cx="144" cy="182" r="4"/><circle cx="190" cy="104" r="4"/>
+    </g>
+    <circle cx="268" cy="70" r="5" fill="#f85149"/>
+    <circle cx="268" cy="70" r="5" fill="none" stroke="#f85149" stroke-width="2">
+      <animate attributeName="r" values="6;20" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="226" y="100" class="mono lbl" fill="#f85149" style="fill:#f85149">anomalía</text>
+  </g>
+</svg>

@@ -1,49 +1,26 @@
-<h1 align="center">Hola, soy Pol 👋</h1>
-<h3 align="center">IA aplicada a ciberseguridad · Agentes de IA y automatización</h3>
+<a href="https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/"><img src="assets/banner.svg" width="100%" alt="Pol Fajardo · IA aplicada a ciberseguridad"></a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Barcelona-remoto%20o%20presencial-1f2937?style=for-the-badge" alt="Barcelona">
-  <img src="https://img.shields.io/badge/Abierto%20a%20trabajo-IA%20%2B%20Ciber-16a34a?style=for-the-badge" alt="Abierto a trabajo">
-</p>
+Soy Pol, de Barcelona. Llevo un par de años montando automatizaciones con n8n y agentes de voz con IA para empresas: primero en Converly, que cofundé, y después en Dígame y en AGP Facilities Group.
 
----
+En octubre de 2026 empecé el Máster en Ciberseguridad con IA de Evolve. Quería entender cómo se rompe lo que construyo y cómo usar la IA para defenderlo. La meta a final de curso es la eJPT.
 
-### Sobre mí
+### En qué ando
 
-- 🤖 Llevo dos años construyendo **automatizaciones con n8n y agentes de IA con voz** para empresas reales (Converly, Dígame, AGP Facilities Group).
-- 🛡️ Desde octubre de 2026 estudio el **Máster en Ciberseguridad con IA** de Evolve, con el objetivo de sacarme la **eJPT**.
-- 🔬 Me interesa el cruce entre las dos cosas: **usar la IA para defender mejor** y entender los riesgos de la propia IA.
-- 📚 Aprendo en público: aquí subo mis laboratorios y proyectos, con lo que funciona y con lo que no.
-
-### Ahora mismo
-
-- Redes y análisis de tráfico con Wireshark
-- Laboratorios con Kali Linux y Nmap (solo entornos propios o plataformas legales)
-- Machine learning para detectar ataques y anomalías: NSL-KDD, scikit-learn, Isolation Forest
-
-### Herramientas
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
+- Redes desde abajo: subnetting, DNS, VLAN y muchas horas de Wireshark.
+- Laboratorios con Kali y Nmap, siempre contra máquinas mías o plataformas legales.
+- Detectar ataques con machine learning: NSL-KDD, scikit-learn, Isolation Forest (el dibujito de arriba va de eso).
 
 ### Proyectos
 
-| Proyecto | Qué es |
-|---|---|
-| [ia-ciberseguridad](https://github.com/polfajaardo/ia-ciberseguridad) | Mis laboratorios de IA aplicada a ciber: detección de intrusiones y anomalías con ML. |
-| [html-to-mp4](https://github.com/polfajaardo/html-to-mp4) | Convierte animaciones HTML en vídeo MP4 con Puppeteer y FFmpeg. |
+**[html-to-mp4](https://github.com/polfajaardo/html-to-mp4)** · convierte animaciones HTML en vídeo MP4 con Puppeteer y FFmpeg.
 
----
+Iré subiendo más a medida que salgan del máster.
 
-<p align="center"><i>Español y catalán nativos · inglés profesional</i></p>
+### Con qué trabajo
+
+`Python` `Jupyter` `scikit-learn` `pandas` `n8n` `JavaScript` `Kali Linux` `Wireshark` `Nmap` `Git`
+
+### Hablemos
+
+Busco trabajo en IA, en ciberseguridad o, mejor aún, en las dos a la vez. Por las mañanas, en remoto o en Barcelona.
+Me encuentras en **[LinkedIn](https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/)**.

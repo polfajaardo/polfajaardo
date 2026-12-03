@@ -1,5 +1,7 @@
 <a href="https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/"><img src="assets/banner.svg" width="100%" alt="Pol Fajardo · IA aplicada a ciberseguridad"></a>
 
+<sub>🇬🇧 [Read in English](README.en.md)</sub>
+
 Soy Pol, de Barcelona. Llevo un par de años montando automatizaciones con n8n y agentes de voz con IA para empresas: primero en Converly, que cofundé, y después en Dígame y en AGP Facilities Group.
 
 En octubre de 2026 empecé el Máster en Ciberseguridad con IA de Evolve. Quería entender cómo se rompe lo que construyo y cómo usar la IA para defenderlo. La meta a final de curso es la eJPT.

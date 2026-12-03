@@ -1,6 +1,6 @@
 <a href="https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/"><img src="assets/banner.svg" width="100%" alt="Pol Fajardo · IA aplicada a ciberseguridad"></a>
 
-<sub>🇬🇧 [Read in English](README.en.md)</sub>
+<sub>🇬🇧 [Read in English](README.en.md)</sub> · <sub>🌐 **[pol-fajardo.netlify.app](https://pol-fajardo.netlify.app)**</sub>
 
 Soy Pol, de Barcelona. Llevo un par de años montando automatizaciones con n8n y agentes de voz con IA para empresas: primero en Converly, que cofundé, y después en Dígame y en AGP Facilities Group.
 
@@ -25,4 +25,4 @@ Iré subiendo más a medida que salgan del máster.
 ### Hablemos
 
 Busco trabajo en IA, en ciberseguridad o, mejor aún, en las dos a la vez. Por las mañanas, en remoto o en Barcelona.
-Me encuentras en **[LinkedIn](https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/)**.
+Me encuentras en **[LinkedIn](https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/)** y en mi web, **[pol-fajardo.netlify.app](https://pol-fajardo.netlify.app)**.

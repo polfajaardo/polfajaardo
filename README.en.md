@@ -1,6 +1,6 @@
 <a href="https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/"><img src="assets/banner-en.svg" width="100%" alt="Pol Fajardo · AI applied to cybersecurity"></a>
 
-<sub>🇪🇸 [Leer en español](README.md)</sub>
+<sub>🇪🇸 [Leer en español](README.md)</sub> · <sub>🌐 **[pol-fajardo.netlify.app](https://pol-fajardo.netlify.app)**</sub>
 
 I'm Pol, from Barcelona. For the last couple of years I've been building n8n automations and AI voice agents for companies: first at Converly, which I co-founded, and then at Dígame and AGP Facilities Group.
 
@@ -25,4 +25,4 @@ More coming as they come out of the course.
 ### Let's talk
 
 I'm looking for a role in AI, in cybersecurity or, ideally, both at once. Mornings, remote or in Barcelona.
-You can find me on **[LinkedIn](https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/)**.
+You can find me on **[LinkedIn](https://www.linkedin.com/in/pol-fajardo-gallen-3309a8343/)** and on my website, **[pol-fajardo.netlify.app](https://pol-fajardo.netlify.app)**.
